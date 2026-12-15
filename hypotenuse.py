@@ -6,4 +6,6 @@ def get_hypotenuse(a, b):
 
 
 if __name__ == "__main__":
-    print(get_hypotenuse(1, 2))
+    a = int(input("Введите a: "))
+    b = int(input("Введите b: "))
+    print("c =", get_hypotenuse(a, b))
